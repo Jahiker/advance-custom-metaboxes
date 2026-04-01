@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Advance Custom Metaboxes
- * Plugin URI:  https://github.com/tu-usuario/advance-custom-metaboxes
+ * Plugin URI:  https://github.com/Jahiker/advance-custom-metaboxes
  * Description: Genera metaboxes personalizados sin depender de ACF. Interfaz visual para crear campos y guardar el código PHP directamente en tu tema.
  * Version:     1.0.0
  * Author:      Jahiker Rojas
