@@ -1,0 +1,10 @@
+/* Advance Custom Metaboxes — base styles */
+#acm-root {
+  min-height: 200px;
+}
+#acm-root * {
+  box-sizing: border-box;
+}
+#acm-root button {
+  font-family: inherit;
+}
